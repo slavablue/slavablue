@@ -3,7 +3,7 @@
   <img src="./globe.gif" alt="Cat" width="100%" />
 </p>
 
-<h1 align="center">Arif Ramadhan Syahnaya</h1>
+<h1 align="center">Slava.id</h1>
 <p align="center"><b>FullStack Web Developer</b></p>
 
 <!-- ======================= TYPING ======================= -->
