@@ -35,7 +35,7 @@
 - **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
 - **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API, Vercel
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
-- **Kontak:** allbertomarcellus33@gmailL.com
+
 
 ---
 
